@@ -1,0 +1,12 @@
+{
+  "format": "openssl-aes-256-cbc-salt-pbkdf2-600000",
+  "source": "optimize-isle2-performance-and-gameplay.zip",
+  "parts": 250,
+  "partPattern": "partNNN.txt",
+  "encoding": "base64",
+  "originalBytes": 5269317,
+  "originalSha256": "55de229aeeb649cea42d83402c93299d87a1b40661a2fed61fb6bc4556d1f2f2",
+  "encryptedBytes": 5269344,
+  "encryptedSha256": "ea0859238401a33daac653ef378cbe4aaf86257b5399be0150c401472355299f",
+  "decrypt": "cat part*.txt | base64 -d > project.zip.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.zip.enc -out optimize-isle2-performance-and-gameplay.zip -pass pass:<PASSWORD>"
+}
